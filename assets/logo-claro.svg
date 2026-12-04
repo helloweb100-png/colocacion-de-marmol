@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Alfredo Lomeli, acabados y colocación de pisos">
+  <title>Alfredo Lomeli · Acabados y colocación de pisos</title>
+  <!-- Versión para fondos oscuros -->
+  <rect x="2" y="2" width="20" height="20" rx="3.5" fill="#F4F1EB"/>
+  <rect x="26" y="2" width="20" height="20" rx="3.5" fill="#3FA7A3"/>
+  <rect x="2" y="26" width="20" height="20" rx="3.5" fill="#3FA7A3"/>
+  <rect x="26" y="26" width="20" height="20" rx="3.5" fill="#F4F1EB"/>
+  <path d="M6 42 C14 33 19 36 24 24 S33 17 42 6" fill="none" stroke="#14181A" stroke-width="1.7" stroke-linecap="round" opacity=".85"/>
+  <path d="M24 18.5v11M18.5 24h11" fill="none" stroke="#E8702A" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
